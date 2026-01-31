@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For My Love 💖</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to bottom, #ffd6e8, #fff);
+  color: #5a2a4a;
+}
+
+section {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+h1, h2 {
+  font-family: 'Great Vibes', cursive;
+}
+
+h1 {
+  font-size: 60px;
+}
+
+h2 {
+  font-size: 48px;
+}
+
+p {
+  max-width: 800px;
+  margin: auto;
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.heart {
+  font-size: 28px;
+  color: #ff4d88;
+}
+
+.hero {
+  height: 100vh;
+  background: linear-gradient(to right, #ffb6c1, #ffd1dc);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.photo-box {
+  width: 260px;
+  height: 260px;
+  border: 3px dashed #ff7aa2;
+  border-radius: 20px;
+  margin: 25px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ff7aa2;
+  font-size: 14px;
+}
+
+.gallery {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.footer {
+  background: #ffb6c1;
+  color: white;
+  padding: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>To the Love of My Life 💖</h1>
+  <p>You are my favorite feeling, my safe place, my forever.</p>
+  <div class="photo-box">Insert His Photo Here</div>
+</section>
+
+<!-- ABOUT HIM -->
+<section>
+  <h2>About You 🌸</h2>
+  <p>
+    You are kind, strong, loving, and effortlessly special.  
+    Your smile lights up my darkest days, and your presence feels like home.
+  </p>
+  <div class="photo-box">Add His Photos</div>
+</section>
+
+<!-- OUR BEGINNING -->
+<section>
+  <h2>How We Began 💞</h2>
+  <p>
+    From the very first moment, something felt different.  
+    What started as a simple connection turned into something beautiful and real.
+  </p>
+  <div class="photo-box">Our First Memories</div>
+</section>
+
+<!-- WHY I LOVE YOU -->
+<section>
+  <h2>Why I Love You ❤️</h2>
+  <p>
+    I love you for your heart, your honesty, your warmth,  
+    and for loving me the way you do.
+  </p>
+  <span class="heart">💕 💋 💕</span>
+</section>
+
+<!-- MEMORIES -->
+<section>
+  <h2>Our Memories 📸</h2>
+  <div class="gallery">
+    <div class="photo-box">Photo 1</div>
+    <div class="photo-box">Photo 2</div>
+    <div class="photo-box">Photo 3</div>
+  </div>
+</section>
+
+<!-- FEELINGS -->
+<section>
+  <h2>How You Make Me Feel 🌷</h2>
+  <p>
+    With you, I feel safe, understood, and deeply loved.  
+    You make ordinary moments feel magical.
+  </p>
+  <div class="photo-box">Favorite Moment</div>
+</section>
+
+<!-- PROMISE -->
+<section>
+  <h2>My Promise to You 💖</h2>
+  <p>
+    I promise to stand by you, support you,  
+    and love you through every chapter of life.
+  </p>
+</section>
+
+<!-- FOREVER -->
+<section class="footer">
+  <h2>Our Forever ✨</h2>
+  <p>
+    No matter where life takes us,  
+    my heart will always choose you.
+  </p>
+  <span class="heart">💗 💗 💗</span>
+</section>
+
+</body>
+</html>
